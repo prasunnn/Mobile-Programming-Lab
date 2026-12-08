@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:paddingTop="50dp"
+    android:layout_marginTop="20dp"
+    android:stretchColumns="*">
+
+    <TableRow>
+        <TextView android:text="Student Roll" android:textStyle="bold" android:padding="8dp" />
+        <TextView android:text="Name" android:textStyle="bold" android:padding="8dp" />
+        <TextView android:text="Address" android:textStyle="bold" android:padding="8dp" />
+    </TableRow>
+
+    <TableRow>
+        <TextView android:text="101" android:padding="8dp" />
+        <TextView android:text="ram" android:padding="8dp" />
+        <TextView android:text="ktm" android:padding="8dp" />
+    </TableRow>
+
+    <TableRow>
+        <TextView android:text="102" android:padding="8dp" />
+        <TextView android:text="hari" android:padding="8dp" />
+        <TextView android:text="Lalitpur" android:padding="8dp" />
+    </TableRow>
+
+    <TableRow>
+        <TextView android:text="104" android:padding="8dp" />
+        <TextView android:text="geeta" android:padding="8dp" />
+        <TextView android:text="Pokhara" android:padding="8dp" />
+    </TableRow>
+
+</TableLayout>
